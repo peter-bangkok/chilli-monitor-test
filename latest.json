@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-21T01:01:22.554Z",
+  "generatedAt": "2026-12-21T01:31:22.542Z",
   "channelsFound": 8,
   "readings": {
     "CH8": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH8",
       "Sensor Time": "2026-12-21 07:26:36",
       "Moisture (%)": "22",
@@ -15,53 +15,53 @@
       "Battery (V)": "1.1"
     },
     "CH7": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH7",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "17",
       "Temperature (?C)": "26.6",
       "EC (?S/cm)": "290",
-      "AD": "812",
-      "EC AD": "497",
+      "AD": "811",
+      "EC AD": "496",
       "Battery (V)": "1.58"
     },
     "CH6": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH6",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "21",
-      "Temperature (?C)": "26.5",
+      "Temperature (?C)": "26.4",
       "EC (?S/cm)": "770",
       "AD": "846",
-      "EC AD": "697",
+      "EC AD": "696",
       "Battery (V)": "1.42"
     },
     "CH5": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH5",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "19",
       "Temperature (?C)": "26.4",
       "EC (?S/cm)": "650",
       "AD": "821",
-      "EC AD": "647",
-      "Battery (V)": "1.54"
+      "EC AD": "646",
+      "Battery (V)": "1.52"
     },
     "CH4": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH4",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "18",
       "Temperature (?C)": "26.2",
       "EC (?S/cm)": "290",
-      "AD": "800",
+      "AD": "799",
       "EC AD": "508",
       "Battery (V)": "1.48"
     },
     "CH3": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH3",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "17",
       "Temperature (?C)": "26.1",
       "EC (?S/cm)": "420",
@@ -70,26 +70,26 @@
       "Battery (V)": "1.46"
     },
     "CH2": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH2",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "17",
       "Temperature (?C)": "26.4",
-      "EC (?S/cm)": "770",
+      "EC (?S/cm)": "760",
       "AD": "801",
-      "EC AD": "683",
+      "EC AD": "682",
       "Battery (V)": "1.46"
     },
     "CH1": {
-      "Logged At": "2026-12-21 07:43:51",
+      "Logged At": "2026-12-21 08:13:52",
       "Channel": "CH1",
-      "Sensor Time": "2026-12-21 07:43:36",
+      "Sensor Time": "2026-12-21 08:13:36",
       "Moisture (%)": "13",
       "Temperature (?C)": "26.9",
       "EC (?S/cm)": "170",
-      "AD": "745",
-      "EC AD": "468",
-      "Battery (V)": "1.48"
+      "AD": "744",
+      "EC AD": "467",
+      "Battery (V)": "1.46"
     }
   }
 }
